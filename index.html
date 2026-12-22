@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA 2026 | College Event Portal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p id="announcement-text">
+      <strong>Announcement:</strong> Early-bird registrations close Jan 15, 2027!
+    </p>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo">AURA <span>2026</span></a>
+
+      <button id="menu-btn" class="menu-btn" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav id="navbar" class="navbar">
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#register">Register</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Homepage / Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="badge">Feb 12–14, 2027 &bull; Vanguard Institute of Technology</p>
+          <h1>Annual Techno-Cultural College Festival</h1>
+          <p>
+            Join 4,500+ students for 24-hour hackathons, robotics battles, music nights,
+            workshops, and gaming tournaments.
+          </p>
+          <div class="hero-buttons">
+            <a href="#register" class="btn btn-primary">Register Now</a>
+            <a href="#events" class="btn btn-outline">View Events</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="assets/images/hero-fest.jpg" alt="AURA 2026 College Festival Main Stage" />
+        </div>
+      </div>
+
+      <!-- Announcements Section -->
+      <div class="container announcements-box">
+        <h2>Latest Announcements</h2>
+        <div class="card-grid three-col" id="announcements-grid">
+          <!-- Filled by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Listings Section -->
+    <section id="events" class="section">
+      <div class="container">
+        <h2 class="section-title">Event Listings</h2>
+        <p class="section-subtitle">Filter by category or search for an event below.</p>
+
+        <div class="filter-bar">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="technical">Technical</button>
+            <button class="filter-btn" data-category="cultural">Cultural</button>
+            <button class="filter-btn" data-category="gaming">Gaming</button>
+            <button class="filter-btn" data-category="workshop">Workshops</button>
+          </div>
+          <input
+            type="text"
+            id="search-input"
+            class="search-input"
+            placeholder="Search events..."
+          />
+        </div>
+
+        <div class="card-grid three-col" id="events-grid">
+          <!-- Filled by JavaScript -->
+        </div>
+        <p id="no-events" class="empty-msg hidden">No matching events found.</p>
+      </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Festival Schedule</h2>
+        <div class="schedule-tabs">
+          <button class="tab-btn active" data-day="Day 1">Day 1 (Feb 12)</button>
+          <button class="tab-btn" data-day="Day 2">Day 2 (Feb 13)</button>
+          <button class="tab-btn" data-day="Day 3">Day 3 (Feb 14)</button>
+        </div>
+        <div class="schedule-list" id="schedule-list">
+          <!-- Filled by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Registration Form Section -->
+    <section id="register" class="section">
+      <div class="container">
+        <h2 class="section-title">Event Registration Form</h2>
+        <p class="section-subtitle">Fill out the form to reserve your spot.</p>
+
+        <form id="register-form" class="form-box" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="reg-name">Full Name *</label>
+              <input type="text" id="reg-name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-email">Email Address *</label>
+              <input type="email" id="reg-email" placeholder="you@college.edu" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-phone">Phone Number *</label>
+              <input type="tel" id="reg-phone" placeholder="10-digit mobile number" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-college">College Name *</label>
+              <input type="text" id="reg-college" placeholder="Your college name" required />
+            </div>
+            <div class="form-group">
+              <label for="reg-event">Select Event *</label>
+              <select id="reg-event" required>
+                <option value="">-- Choose an event --</option>
+                <!-- Filled by JavaScript -->
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="reg-type">Participation Type</label>
+              <select id="reg-type">
+                <option value="Solo">Solo</option>
+                <option value="Team">Team (2–4 Members)</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit Registration</button>
+          <p id="reg-error" class="error-msg hidden"></p>
+          <div id="reg-success" class="success-box hidden"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Event Gallery Section -->
+    <section id="gallery" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Event Gallery</h2>
+        <p class="section-subtitle">Click any photo to view it larger.</p>
+
+        <div class="card-grid two-col" id="gallery-grid">
+          <figure class="gallery-card">
+            <img src="assets/images/hero-fest.jpg" alt="Main Stage Opening Night" />
+            <figcaption>Main Stage Opening Night</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/images/hackathon.jpg" alt="CodePulse 24-Hour Hackathon" />
+            <figcaption>CodePulse 24-Hour Hackathon</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/images/cultural-night.jpg" alt="Sonic Clash Battle of Bands" />
+            <figcaption>Sonic Clash: Battle of Bands</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="assets/images/robotics-expo.jpg" alt="RoboWars Autonomous Rover Arena" />
+            <figcaption>RoboWars &amp; Rover Arena</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Festival Helpdesk</h3>
+            <p><strong>Venue:</strong> Vanguard Institute of Technology, Bengaluru</p>
+            <p><strong>Email:</strong> aura2026@vanguard.edu</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Timings:</strong> 9:00 AM – 8:00 PM</p>
+          </div>
+
+          <form id="contact-form" class="form-box" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Your Name *</label>
+              <input type="text" id="contact-name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address *</label>
+              <input type="email" id="contact-email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message *</label>
+              <textarea id="contact-message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="contact-error" class="error-msg hidden"></p>
+            <div id="contact-success" class="success-box hidden">
+              Thank you! Your message has been sent to the AURA 2026 team.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Lightbox for Gallery -->
+  <div id="lightbox" class="lightbox hidden">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026–2027 AURA College Festival. Built with HTML5, CSS3 &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
