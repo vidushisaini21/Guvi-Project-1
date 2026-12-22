@@ -40,4 +40,4 @@ No installation, build tools, or backend server are required:
 
 - **Repository**: https://github.com/vidushisaini21/Guvi-Project-1
 - **GitHub Pages**: Go to **Settings → Pages** in the repository, select the `main` branch (`/root`), and save. Your site will be live at `https://vidushisaini21.github.io/Guvi-Project-1/`.
-- **Netlify / Vercel**: Drag and drop the project folder to deploy as a static site.
+
